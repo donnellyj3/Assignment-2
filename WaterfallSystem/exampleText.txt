@@ -1,0 +1,10 @@
+Waterfall Model
+
+1. Create the base classes for the program
+2. Fully configure the student class
+3. Fully configure the instructor class
+4. Fully configure the admin class
+5. Integrate database into the code
+6. Create the framework of the website
+7. Fully integrate the codebase into the website
+All of these steps are to be done completely before moving on to the next one, and no step is to be skipped.
