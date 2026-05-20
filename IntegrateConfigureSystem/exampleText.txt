@@ -1,0 +1,13 @@
+Integrate & Configure Model
+
+* I would use **Supabase/PostgreSQL** to store courses, prerequisites, student progress, and advising plans.
+
+* I would build a simple **React or Streamlit interface** where students can enter completed classes and view their plan.
+
+* I would use **Supabase Auth** so students and advisors have secure accounts.
+
+* I would connect an **AI document search tool** to official course catalogs and advising documents.
+
+* The planning logic would be rule-based, while the AI would mainly explain the plan in plain English.
+
+* Timeline: **Weeks 1–2 database**, **Weeks 3–4 planner**, **Weeks 5–6 interface**, **Weeks 7–8 integration**, **Weeks 9–10 AI**, **Weeks 11–12 testing**.
